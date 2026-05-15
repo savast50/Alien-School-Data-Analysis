@@ -1,0 +1,15 @@
+#temp stuff
+target/
+
+#logs
+*.log
+
+#IDE configs
+.idea/
+.vscode/
+
+#OS files
+.DS_Store
+Thumbs.db
+
+.vscode/launch.json
